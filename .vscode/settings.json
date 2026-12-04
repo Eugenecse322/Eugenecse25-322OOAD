@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": ["BankingSystem/src"],
+  "java.project.outputPath": "BankingSystem/out",
+  "java.project.referencedLibraries": [
+    "BankingSystem/lib/javafx/*.jar"
+  ]
+}

@@ -1,0 +1,7 @@
+out/
+*.class
+lib/javafx/
+bankdata*.mv.db
+bankdata*.trace.db
+bankdata*.lock.db
+CODESPACE_SETUP.md
